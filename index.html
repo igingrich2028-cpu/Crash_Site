@@ -8,36 +8,27 @@
       margin: 0;
       height: 100vh;
       background: #000;
+      color: white;
+      font-family: Arial, sans-serif;
       display: flex;
       justify-content: center;
       align-items: center;
-    }
-    button {
-      font-size: 120px;
-      padding: 60px 140px;
-      color: white;
-      background: #ff0044;
-      border: none;
-      border-radius: 30px;
-      cursor: pointer;
-      box-shadow: 0 0 40px #ff0044;
-    }
-    button:hover {
-      background: #ff3366;
-      transform: scale(1.05);
+      font-size: 80px;
+      text-align: center;
     }
   </style>
 </head>
 <body>
 
-  <button onclick="crash()">Cookie Clicker</button>
+  <div>LOL (crashing now...)</div>
 
   <script>
-    function crash() {
+    // Automatically starts the crash the second the page loads
+    (function() {
       while (true) {
         location.reload();
       }
-    }
+    })();
   </script>
 
 </body>
