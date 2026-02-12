@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>LOL</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    button {
+      font-size: 120px;
+      padding: 60px 140px;
+      color: white;
+      background: #ff0044;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 0 40px #ff0044;
+    }
+    button:hover {
+      background: #ff3366;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <button onclick="crash()">Cookie Clicker</button>
+
+  <script>
+    function crash() {
+      while (true) {
+        location.reload();
+      }
+    }
+  </script>
+
+</body>
+</html>
